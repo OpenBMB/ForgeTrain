@@ -22,6 +22,16 @@
 
 ---
 
+## 📢 News
+
+- 📄 **[2026-11]** ForgeSystem paper release: [arXiv:2611.12288](https://arxiv.org/abs/2611.12288) — an architecture for demand-specific artefact production with AI agents.
+- 📄 **[2026-11]** ForgeKernel paper release: [arXiv:2611.04998](https://arxiv.org/abs/2611.04998) — self-evolving kernels catching and surpassing experts and agents, code open-sourced at [OpenBMB/ForgeKernel](https://github.com/OpenBMB/ForgeKernel).
+- 📄 **[2026-10]** JustGoal paper release: [arXiv:2610.36434](https://arxiv.org/abs/2610.36434) — with only a goal, the AI baseline is above the expert kernels.
+- 📄 **[2026-09]** ForgeTrain technical report release: [arXiv:2609.13645](https://arxiv.org/abs/2609.13645) — forging production-grade training frameworks via harness-driven AI development ([PDF](./assets/forgetrain_paper.pdf)).
+- 📌 **[2026-05]** ForgeTrain v0.1.0 released — first public release of the training engine; the Harness that produced it is *coming soon*. MiniCPM4-0.5B pretrained on 64× H100, achieving **44.13% MFU**.
+
+---
+
 ## ✨ Highlights
 
 - 🤖 **100% Agent-Loop Authored** — the entire framework produced by an AI Agent running in auto-loop mode, with zero manual edits
@@ -29,14 +39,6 @@
 - 🚀 **44.13% MFU on H100** — ~10% above the Megatron-LM baseline (~40%), validated on 64× H100 with BF16, DP-only
 - ✅ **Production-Validated** — MiniCPM4-0.5B fully pretrained, real model weights produced (not a demo)
 - 🛠️ **GEMM + Attention kernels authored by the agent loop** — **per-op MFU up to 90%**; FlashAttention written from scratch, outperforms Transformer Engine / FA3, on par with FA4
-
----
-
-## 🗺️ Roadmap
-
-- **Reproduction live demo**
-- **Huawei MiniCPM5-1B training framework**
-- **Training framework self-generates the Harness scaffolding**
 
 ---
 
@@ -56,19 +58,11 @@
 
 ---
 
-## 📢 News
-
-- 🎉 **[2026-08] Paper released!** — our technical report *“ForgeTrain: Forging Production-Grade Training Frameworks via Harness-Driven AI Development”* is now available — **[Read the PDF](./assets/forgetrain_paper.pdf)**
-- 📌 **[2026-05] ForgeTrain v0.1.0 released** — first public release of the training engine; the Harness that produced it is *coming soon*. MiniCPM4-0.5B pretrained on 64× H100, achieving **44.13% MFU**.
-
----
-
 ## Table of Contents
 
-- [Highlights](#-highlights)
-- [Roadmap](#-roadmap)
-- [Feature Comparison](#feature-comparison)
 - [News](#-news)
+- [Highlights](#-highlights)
+- [Feature Comparison](#feature-comparison)
 - [Agent-Friendly Quick Deploy](#-agent-friendly-quick-deploy)
 - [Repository Layout](#repository-layout)
 - [Quick Start](#quick-start)

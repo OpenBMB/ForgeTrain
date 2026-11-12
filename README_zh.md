@@ -22,6 +22,16 @@
 
 ---
 
+## 📢 动态
+
+- 📄 **[2026-11]** ForgeSystem 论文发布：[arXiv:2611.12288](https://arxiv.org/abs/2611.12288) — 面向特定需求、由 AI Agent 生产软件制品的体系架构。
+- 📄 **[2026-11]** ForgeKernel 论文发布：[arXiv:2611.04998](https://arxiv.org/abs/2611.04998) — 自进化 GPU 算子，追平并超越专家与其他 Agent，代码已开源于 [OpenBMB/ForgeKernel](https://github.com/OpenBMB/ForgeKernel)。
+- 📄 **[2026-10]** JustGoal 论文发布：[arXiv:2610.36434](https://arxiv.org/abs/2610.36434) — 只给一个目标，AI 基线即可超越专家算子库。
+- 📄 **[2026-09]** ForgeTrain 技术报告发布：[arXiv:2609.13645](https://arxiv.org/abs/2609.13645) — Harness 驱动 AI 开发锻造生产级训练框架（[PDF](./assets/forgetrain_paper.pdf)）。
+- 📌 **[2026-05]** ForgeTrain v0.1.0 发布 — 首个公开版本，包含完整训练引擎；产出它的 Harness 脚手架 *即将开源*。MiniCPM4-0.5B 在 64× H100 上预训练，达到 **44.13% MFU**。
+
+---
+
 ## ✨ 项目亮点
 
 - 🤖 **100% Agent Loop 自主产出** — 整个框架由 AI Agent 在 auto-loop 模式下自主产出，零人工改码
@@ -29,14 +39,6 @@
 - 🚀 **H100 上 MFU 44.13%** — 较 Megatron-LM 基线（~40%）高出约 10%，在 64× H100、BF16、DP-only 上验证
 - ✅ **生产环境验证** — MiniCPM4-0.5B 完整预训练，产出可用模型权重（非 demo）
 - 🛠️ **GEMM 与 Attention 算子 Agent Loop 自驱产出** — **算子最高 MFU 达到 90%**；FlashAttention 完全自研，性能超越 Transformer Engine / FA3，对标 FA4
-
----
-
-## 🗺️ Roadmap
-
-- **复现实况 Demo**
-- **华为 MiniCPM5-1B 训练框架**
-- **训练框架自生成 Harness 脚手架**
 
 ---
 
@@ -58,19 +60,11 @@
 
 ---
 
-## 📢 动态
-
-- 🎉 **[2026-08] 论文发布！** — 技术报告《ForgeTrain: Forging Production-Grade Training Frameworks via Harness-Driven AI Development》正式公开 — **[阅读 PDF](./assets/forgetrain_paper.pdf)**
-- 📌 **[2026-05] ForgeTrain v0.1.0 发布** — 首个公开版本，包含完整训练引擎；产出它的 Harness 脚手架 *即将开源*。MiniCPM4-0.5B 在 64× H100 上预训练，达到 **44.13% MFU**。
-
----
-
 ## 目录
 
-- [项目亮点](#-项目亮点)
-- [Roadmap](#-roadmap)
-- [特性对比](#特性对比)
 - [动态](#-动态)
+- [项目亮点](#-项目亮点)
+- [特性对比](#特性对比)
 - [Agent 友好快速部署](#-agent-友好快速部署)
 - [仓库结构](#仓库结构)
 - [快速开始](#快速开始)
